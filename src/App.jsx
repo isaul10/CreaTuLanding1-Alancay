@@ -10,7 +10,7 @@ export default function App() {
       <Routes>
         <Route
           path="/"
-          element={<ContenedorListaProductos mensaje="¡Bienvenido al inicio!" />}
+          element={<ContenedorListaProductos mensaje="Bienvenido al inicio" />}
         />
 
         <Route
